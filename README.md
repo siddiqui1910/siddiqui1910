@@ -1,8 +1,14 @@
-# Hi, I'm Daniyal Siddiqui
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Daniyal+Siddiqui;CS+Student+%7C+Backend+%26+DevOps;Building+in+Public" alt="Typing SVG" />
+</div>
 
 **CS student in Karachi, Pakistan** — learning backend systems and DevOps one small program at a time.
 
 Currently: writing Python daily, breaking things, fixing them.
+
+<div align="center">
+  <img src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=siddiqui1910&theme=tokyonight&headerStyle=mac&typingSpeed=100" alt="Terminal Stats" />
+</div>
 
 ## What I'm working on
 - Python fundamentals (loops, functions, OOP)
@@ -13,28 +19,13 @@ Currently: writing Python daily, breaking things, fixing them.
 `Python` · `Git` · `Linux (basics)` · `SQL (basics)`
 
 ## Projects (early stage)
-- (https://github.com/siddiqui1910/name-formatter) — even/odd, divisibility, perfect squares, edge cases
-- https://github.com/siddiqui1910/grade-calculator — input validation, percentage to letter grade
-- https://github.com/siddiqui1910/number-analyzer — string manipulation (currently hardcoded for 3 words; loop version coming)
-- https://github.com/siddiqui1910/coordinate-distance — tuples and math
-- https://github.com/siddiqui1910/shopping-cart-total — lists, tax calculation, formatting
+- [number-analyzer](https://github.com/siddiqui1910/number-analyzer) — even/odd, divisibility, perfect squares, edge cases
+- [grade-calculator](https://github.com/siddiqui1910/grade-calculator) — input validation, percentage to letter grade
+- [name-formatter](https://github.com/siddiqui1910/name-formatter) — string manipulation (currently hardcoded for 3 words; loop version coming)
+- [coordinate-distance](https://github.com/siddiqui1910/coordinate-distance) — tuples and math
+- [shopping-cart-total](https://github.com/siddiqui1910/shopping-cart-total) — lists, tax calculation, formatting
 
 These are small. They will get bigger.
 
 ## Goals
-Backend → DevOps → ML/MLOps. Long road. Building in public.
-
-<!--
-**siddiqui1910/siddiqui1910** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Backend → DevOps → MLOps. Long road. Building in public.
