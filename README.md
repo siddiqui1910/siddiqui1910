@@ -26,7 +26,7 @@
 
 ### Featured Projects
 
-* **[Fish Pond Management Database]**([https://github.com/siddiqui1910](https://github.com/siddiqui1910/FFMS-project-demo)) — Normalized relational database schema designed to track aquaculture operations, stock records, and data integrity using SQL constraints and structured queries.
+* **[Fish Farm Management System (FFMS)]** ([https://github.com/siddiqui1910](https://github.com/siddiqui1910/FFMS-project-demo)) — Full-stack 16-table PostgreSQL, Django REST Framework, and Next.js application built to manage operations, feed inventory, water quality, and P&L reporting for a 96-acre fish farm in Gharo, Sindh.
 * **Network Traffic Anomaly Classifier** *(In Progress)* — Machine learning pipeline using Python (`scikit-learn`), FastAPI, and PostgreSQL to classify network flow anomalies and log threat predictions.
 * **Python Foundations & Problem-Solving** — Collection of modular scripts ([number-analyzer](https://github.com/siddiqui1910/number-analyzer), [grade-calculator](https://github.com/siddiqui1910/grade-calculator), [coordinate-distance](https://github.com/siddiqui1910/coordinate-distance), [shopping-cart-total](https://github.com/siddiqui1910/shopping-cart-total)) practicing data structures, input validation, and clean code habits.
 
