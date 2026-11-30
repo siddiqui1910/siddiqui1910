@@ -13,10 +13,10 @@
 ---
 
 ### About Me
-- 🎓 **5th-semester CS student** with strong foundations in Data Structures, OOP, DBMS, Computer Networking, Linear Algebra, and Probability & Statistics.
-- 💻 **Currently building:** Backend APIs with **FastAPI**, relational databases with **PostgreSQL**, and containerized workflows with **Docker** on Linux (WSL2).
-- 🎯 **Focus areas:** Backend Systems → Data Engineering → Applied AI / ML Systems.
-- 🤝 **Open to:** Software Engineering / Computer Science internships and collaborative projects.
+-  **5th-semester CS student** with strong foundations in Data Structures, OOP, DBMS, Computer Networking, Linear Algebra, and Probability & Statistics.
+-  **Currently building:** Backend APIs with **FastAPI**, relational databases with **PostgreSQL**, and containerized workflows with **Docker** on Linux (WSL2).
+-  **Focus areas:** Backend Systems → Data Engineering → Applied AI / ML Systems.
+-  **Open to:** Software Engineering / Computer Science internships and collaborative projects.
 
 ---
 
@@ -36,4 +36,4 @@
 ---
 
 ### Roadmap
-`Core CS & Math` ✅ → `Python + SQL + Docker` 🔄 → `Applied AI & ML Systems` 🚀
+`Core CS & Math` → `Python + SQL + Docker` → `Applied AI & ML Systems`
