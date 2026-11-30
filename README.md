@@ -8,7 +8,7 @@
 </p>
 
 ### Connect
-- 💼 **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/your-handle](https://www.linkedin.com/in/daniyal-siddiqui-5704a032b/))
+- 💼 **LinkedIn:** (https://www.linkedin.com/in/your-handle](https://www.linkedin.com/in/daniyal-siddiqui-5704a032b/))
 
 ---
 
